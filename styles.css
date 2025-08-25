@@ -117,9 +117,6 @@ button.add-to-cart:hover{
     }
     
     img.product-img{
-        border-top-left-radius: 15px;
-        border-top-right-radius: 0px !important;
-        border-bottom-left-radius: 15px;
         object-fit: cover;
         content: url(./images/image-product-desktop.jpg);
         width: 100%;
